@@ -1106,6 +1106,8 @@ Recent news of this GitHub repo are listed as follows.
     - ***MultiBinder:*** Preventing Multi-Subject Identity Leakage in Personalized Video Generation [[Paper]](https://2026.acmmm.org/site/technical-programme.html#entry-session-40)
     - ***Disco-LoRA:*** Disentangled Composition of Content, Style, and Motion for Multi-concept Video Customization [[Paper]](https://arxiv.org/pdf/2606.26668)
     - ***Slot-ID:*** Identity-Preserving Video Generation from Reference Videos via Slot-Based Temporal Identity Encoding [[Paper]](https://arxiv.org/pdf/2601.01352)
+  - **arXiv**
+    - On-Policy Codec Distillation for Efficient All-in-One Video Generation [[Paper]](https://arxiv.org/abs/2611.31184) [[Project]](https://kiteretsu77.github.io/CodecOPSD_website/) [[Code]](https://github.com/Kiteretsu77/CodecOPSD)
 - <span id="personalized-year-2025">**Year 2025**</span>
   - **ICCV**
     - ***DualReal:*** Adaptive Joint Training for Lossless Identity-Motion Fusion in Video Customization [[Paper]](https://arxiv.org/abs/2505.02192)
