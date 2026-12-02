@@ -109,6 +109,7 @@ Recent news of this GitHub repo are listed as follows.
 |Pika|Pika|2023|-|[link](https://pika.art/)|-|
 |PixelDance|ByteDance|2023|[link](https://arxiv.org/abs/2311.10982)|[link](https://makepixelsdance.github.io/)|-|
 |Podframes|Jellypod|2026|-|[link](https://github.com/Jellypod-Inc/podframes)|Open-source topic-to-podcast video pipeline with mixed TTS voices, lip-synced avatars, captions, and b-roll.|
+|iArt|iArt|2026|-|[link](https://www.iart.ai/)|Prompt-to-motion-graphics video: generates code-based animations (logo animation, kinetic typography, explainers) that can be refined through conversational edits and exported as video.|
 
 
 [<u><small><🎯Back to Top></small></u>](#contents)
