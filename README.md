@@ -90,14 +90,14 @@ Recent news of this GitHub repo are listed as follows.
 
 |Name|Organization|Year|Research Paper|Website|Specialties|
 |-|-|-|-|-|-|
-|Sora|OpenAI|2024|[link](https://www.midjourney.com/home)|[link](https://openai.com/sora)|-|
+|Sora|OpenAI|2024|[link](https://openai.com/index/video-generation-models-as-world-simulators/)|[link](https://openai.com/index/sora/)|Discontinued: web/app on Apr 26, 2026, API on Sep 24, 2026 ([notice](https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation)).|
 |Lumiere|Google|2024|[link](https://arxiv.org/abs/2401.12945)|[link](https://lumiere-video.github.io/)|-|
 |VideoPoet|Google|2023|-|[link](https://sites.research.google/videopoet/)|-|
 |W.A.I.T|Google|2023|[link](https://arxiv.org/pdf/2312.06662.pdf)|[link](https://walt-video-diffusion.github.io/)|-|
 |Gen-2|Runaway|2023|-|[link](https://research.runwayml.com/gen2)|-|
 |Gen-1|Runaway|2023|-|[link](https://research.runwayml.com/gen1)|-|
 |Animate Anyone|Alibaba|2023|[link](https://arxiv.org/pdf/2311.17117.pdf)|[link](https://humanaigc.github.io/animate-anyone/)|-|
-|Outfit Anyone|Alibaba|2023|-|[link](https://outfitanyone.app/)|-|
+|Outfit Anyone|Alibaba|2023|-|[link](https://humanaigc.github.io/outfit-anyone/)|-|
 |Stable Video|StabilityAI|2023|[link](https://arxiv.org/pdf/2311.15127.pdf)|[link](https://www.stablevideo.com/)|-|
 |Pixeling|HiDream.ai|2023|-|[link](https://hidreamai.com/#/)|-|
 |DomoAI|DomoAI|2023|-|[link](https://domoai.app/)|-|
