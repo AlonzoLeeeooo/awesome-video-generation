@@ -99,6 +99,7 @@ Recent news of this GitHub repo are listed as follows.
 |Animate Anyone|Alibaba|2023|[link](https://arxiv.org/pdf/2311.17117.pdf)|[link](https://humanaigc.github.io/animate-anyone/)|-|
 |Outfit Anyone|Alibaba|2023|-|[link](https://humanaigc.github.io/outfit-anyone/)|-|
 |Stable Video|StabilityAI|2023|[link](https://arxiv.org/pdf/2311.15127.pdf)|[link](https://www.stablevideo.com/)|-|
+|SpokesX|SpokesX|2026|-|[link](https://www.spokesx.com)|Browser workspace for AI spokesperson and prompt-based marketing videos with brand workspaces, reusable AIGC actors, and pre-generation credit quotes.|
 |Pixeling|HiDream.ai|2023|-|[link](https://hidreamai.com/#/)|-|
 |DomoAI|DomoAI|2023|-|[link](https://domoai.app/)|-|
 |Emu|Meta|2023|[link](https://arxiv.org/abs/2311.10709)|[link](https://emu-video.metademolab.com/)|-|
