@@ -109,6 +109,7 @@ Recent news of this GitHub repo are listed as follows.
 |Pika|Pika|2023|-|[link](https://pika.art/)|-|
 |PixelDance|ByteDance|2023|[link](https://arxiv.org/abs/2311.10982)|[link](https://makepixelsdance.github.io/)|-|
 |Podframes|Jellypod|2026|-|[link](https://github.com/Jellypod-Inc/podframes)|Open-source topic-to-podcast video pipeline with mixed TTS voices, lip-synced avatars, captions, and b-roll.|
+|GenMagic|O-mega Enterprise, Inc.|2026|-|[link](https://genmagic.co)|Pay-as-you-go multi-model video & image studio and OpenAI-compatible API / MCP server across Veo 3.1, Seedance 2.0 & 2.5, Wan 3.0, FLUX 3.1 Video, Runway Gen-4.5, and 450+ models on one balance.|
 
 
 [<u><small><🎯Back to Top></small></u>](#contents)
