@@ -109,6 +109,7 @@ Recent news of this GitHub repo are listed as follows.
 |Pika|Pika|2023|-|[link](https://pika.art/)|-|
 |PixelDance|ByteDance|2023|[link](https://arxiv.org/abs/2311.10982)|[link](https://makepixelsdance.github.io/)|-|
 |Podframes|Jellypod|2026|-|[link](https://github.com/Jellypod-Inc/podframes)|Open-source topic-to-podcast video pipeline with mixed TTS voices, lip-synced avatars, captions, and b-roll.|
+|AdMuse|Tencent|2026|[link](https://arxiv.org/abs/2612.28881)|[link](https://tencent.github.io/Admuse/)|Open-source agent-skill collection that turns a product image into a high-performing ad video; 123 samples, 119 personas, 80+ effects, bring-your-own video providers.|
 
 
 [<u><small><🎯Back to Top></small></u>](#contents)
