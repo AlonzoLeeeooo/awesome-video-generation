@@ -128,6 +128,10 @@ Recent news of this GitHub repo are listed as follows.
 <!-- omit in toc -->
 ## Text-to-Video Generation
 - <span id="text-year-2026">**Year 2026**</span>
+  - **EMNLP**
+    - ***VGI-BENCH:*** Probing Visual Intelligence in Video Generation Models [[Paper]](https://arxiv.org/abs/2608.19583) [[Project]](https://hexuan21.github.io/VGI-Bench/)
+  - **arXiv**
+    - ***EmoReward:*** Self-Evolving Reward Calibration for Emotional Video Generation RL [[Paper]](https://arxiv.org/abs/2611.06518) [[Project]](https://emoreward-project.github.io/)
   - **CVPR**
     - Physical Simulator In-the-Loop Video Generation [[Paper]](https://arxiv.org/abs/2603.06408)
     - ***PyraTok:*** Language-Aligned Pyramidal Tokenizer for Video Understanding and Generation [[Paper]](https://arxiv.org/abs/2601.16210)
