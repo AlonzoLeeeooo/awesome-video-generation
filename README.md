@@ -109,6 +109,7 @@ Recent news of this GitHub repo are listed as follows.
 |Pika|Pika|2023|-|[link](https://pika.art/)|-|
 |PixelDance|ByteDance|2023|[link](https://arxiv.org/abs/2311.10982)|[link](https://makepixelsdance.github.io/)|-|
 |Podframes|Jellypod|2026|-|[link](https://github.com/Jellypod-Inc/podframes)|Open-source topic-to-podcast video pipeline with mixed TTS voices, lip-synced avatars, captions, and b-roll.|
+|Luroa|Luroa Studio|2026|-|[flat rate AI video generator](https://luroa.ai/ai-video-generator-without-credits)|Unlimited AI video & image generator on paid plans: print-sharp pictures and videos that come back with their own sound, and no counter ticking while you work. Includes OpenAPI 3.1 REST API and Hosted Streamable HTTP MCP.|
 
 
 [<u><small><🎯Back to Top></small></u>](#contents)
