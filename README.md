@@ -110,6 +110,7 @@ Recent news of this GitHub repo are listed as follows.
 |PixelDance|ByteDance|2023|[link](https://arxiv.org/abs/2311.10982)|[link](https://makepixelsdance.github.io/)|-|
 |Podframes|Jellypod|2026|-|[link](https://github.com/Jellypod-Inc/podframes)|Open-source topic-to-podcast video pipeline with mixed TTS voices, lip-synced avatars, captions, and b-roll.|
 |Phosphene|Mr. Bizarro|2026|-|[link](https://github.com/mrbizarro/Phosphene)|Free MIT open-source offline Apple Silicon desktop studio for LTX-2.5 video with synchronized audio, photo editing, 24-language speech, and 48 kHz music.|
+|MoveFrame|MoveFrame|2026|-|[link](https://moveframe.app/)|Web-based AI image-to-video and text-to-video generator with free no-signup trial options.|
 
 
 [<u><small><🎯Back to Top></small></u>](#contents)
