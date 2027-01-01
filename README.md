@@ -110,6 +110,7 @@ Recent news of this GitHub repo are listed as follows.
 |PixelDance|ByteDance|2023|[link](https://arxiv.org/abs/2311.10982)|[link](https://makepixelsdance.github.io/)|-|
 |Podframes|Jellypod|2026|-|[link](https://github.com/Jellypod-Inc/podframes)|Open-source topic-to-podcast video pipeline with mixed TTS voices, lip-synced avatars, captions, and b-roll.|
 |Phosphene|Mr. Bizarro|2026|-|[link](https://github.com/mrbizarro/Phosphene)|Free MIT open-source offline Apple Silicon desktop studio for LTX-2.5 video with synchronized audio, photo editing, 24-language speech, and 48 kHz music.|
+|YWave AI Video MCP & Studio|YWave|2026|-|[link](https://github.com/yuanweizhang94-crypto/ywave-ai-video-mcp)|Open-source MCP server and web workbench ([studio.imzyw.com](https://studio.imzyw.com/)) unifying Seedance 2.6, MAGI 2.5, HappyWan 45s, and PixVerse V7 with 12h health routing and CapCut/DaVinci export.|
 
 
 [<u><small><🎯Back to Top></small></u>](#contents)
