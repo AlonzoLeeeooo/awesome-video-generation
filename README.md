@@ -132,6 +132,7 @@ Recent news of this GitHub repo are listed as follows.
   - **EMNLP**
     - ***VGI-BENCH:*** Probing Visual Intelligence in Video Generation Models [[Paper]](https://arxiv.org/abs/2608.19583) [[Project]](https://hexuan21.github.io/VGI-Bench/)
   - **arXiv**
+    - ***MovieRoll:*** A Systematic Framework for Rolling Out Long-Form Videos [[Paper]](https://arxiv.org/abs/2611.21339) [[Project]](https://tencent-hunyuan.github.io/MovieRoll/) [[Code]](https://github.com/Tencent-Hunyuan/MovieRoll)
     - ***EmoReward:*** Self-Evolving Reward Calibration for Emotional Video Generation RL [[Paper]](https://arxiv.org/abs/2611.06518) [[Project]](https://emoreward-project.github.io/)
   - **CVPR**
     - Physical Simulator In-the-Loop Video Generation [[Paper]](https://arxiv.org/abs/2603.06408)
